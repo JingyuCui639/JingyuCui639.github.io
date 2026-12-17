@@ -7,7 +7,7 @@ author_profile: true
 
 ## Peer-reviewed publications and submissions
 
-1. **Cui, J.** and Yi, G. Y. (2025). Estimation and variable selection in multivariate regression with mixed measurement error and misclassification in covariates and missingness in responses. *Major revision at Electronic Journal of Statistics.*
+1. **Cui, J.** and Yi, G. Y. (2025). Estimation and variable selection in multivariate regression with mixed measurement error and misclassification in covariates and missingness in responses. *Electronic Journal of Statistics*, 20(2), 5755-5819.
 2. **Cui, J.** and Yi, G. Y. (2025). Multivariate regression with measurement error: bias analysis and estimation. *Journal of Nonparametric Statistics*, 37(4), 1257–1297.
 3. Wang, S., Bai, C., Li, G., **Cui, J.**, Mao, R., Tian, J., Lv, D., Zhang, T., Liu, Y., Feng, Z., & Zhu, H. (2025). Dietary vitamin E intake, life expectancy, and mortality risk among adults in the United Kingdom and the United States. *International Journal of Surgery.* Advance online publication.(https://doi.org/10.1097/JS9.0000000000004067)
 4. **Cui, J.** and Yi, G. Y. (2024). Variable selection in multivariate regression models with measurement error in covariates. *Journal of Multivariate Analysis*, 202, 105299.
